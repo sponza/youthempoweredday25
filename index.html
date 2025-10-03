@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DynoByte - Pixel Platformer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>DynoByte</h1>
+            <div class="score">Score: <span id="score">0</span></div>
+            <div class="instructions">Use ARROW KEYS or WASD to move and jump!</div>
+        </div>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        
+        <!-- Touch Controls -->
+        <div class="touch-controls">
+            <button id="leftBtn" class="control-btn left-btn">←</button>
+            <button id="rightBtn" class="control-btn right-btn">→</button>
+            <button id="jumpBtn" class="control-btn jump-btn">B</button>
+        </div>
+        
+        <div class="game-footer">
+            <p>Collect stars and avoid falling! Press R to restart.</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
